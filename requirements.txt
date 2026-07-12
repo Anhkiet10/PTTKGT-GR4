@@ -1,0 +1,7 @@
+# Dự án chỉ dùng thư viện chuẩn của Python (>= 3.10):
+#   - dataclasses, itertools, heapq, multiprocessing, random, statistics, csv, json, argparse
+# Không cần cài thêm package ngoài nào để chạy benchmark.
+#
+# Tuỳ chọn (nếu muốn vẽ biểu đồ trực quan hoá kết quả CSV):
+matplotlib>=3.7
+pandas>=2.0
